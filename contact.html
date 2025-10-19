@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RentWheels-contact</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <nav class="bg-[#111111] shadow-md fixed w-full top-0 left-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="#" class="text-2xl font-bold text-white">Rent<span class="text-blue-500">Wheels</span></a>
+    <input type="checkbox" id="menu-toggle" class="hidden peer">
+    <label for="menu-toggle" class="cursor-pointer md:hidden text-white">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </label>
+    <ul
+      class="hidden md:flex space-x-8 font-medium text-gray-300 peer-checked:flex peer-checked:flex-col peer-checked:absolute peer-checked:top-16 peer-checked:left-0 peer-checked:w-full peer-checked:bg-[#111111] peer-checked:shadow-md peer-checked:space-x-0 peer-checked:space-y-4 peer-checked:px-6 peer-checked:py-4 transition-all duration-300">
+      <li><a href="index.html" class="hover:text-blue-500 border-b-2 border-transparent hover:border-blue-500 pb-1">Home</a></li>
+      <li><a href="#" class="hover:text-blue-500 border-b-2 border-transparent hover:border-blue-500 pb-1">Listing</a></li>
+      <li><a href="#" class="hover:text-blue-500 border-b-2 border-transparent hover:border-blue-500 pb-1">Testimonials</a></li>
+      <li><a href="#" class="hover:text-blue-500 border-b-2 border-transparent hover:border-blue-500 pb-1">Blog</a></li>
+      <li><a href="#" class="hover:text-blue-500 border-b-2 border-transparent hover:border-blue-500 pb-1">About</a></li>
+      <li><a href="contact.html" class="hover:text-blue-500 border-b-2 border-transparent hover:border-blue-500 pb-1">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+    <section class="bg-gray-900 text-gray-100 py-20">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-blue-400 text-center mb-4">Get In Touch</h2>
+    <p class="text-gray-400 text-center mb-12">We’re here to help and answer any question you might have.</p>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+      <div class="bg-gray-800 p-8 rounded-xl shadow-lg">
+        <form action="#" method="POST" class="space-y-6">
+          <div>
+            <label class="block text-sm font-semibold mb-2">Full Name</label>
+            <input type="text" placeholder="Enter your name"
+              class="w-full bg-gray-700 text-gray-200 px-4 py-3 rounded-md border border-gray-600 focus:border-blue-500 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-2">Email Address</label>
+            <input type="email" placeholder="Enter your email"
+              class="w-full bg-gray-700 text-gray-200 px-4 py-3 rounded-md border border-gray-600 focus:border-blue-500 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-2">Subject</label>
+            <input type="text" placeholder="Enter subject"
+              class="w-full bg-gray-700 text-gray-200 px-4 py-3 rounded-md border border-gray-600 focus:border-blue-500 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-sm font-semibold mb-2">Message</label>
+            <textarea rows="5" placeholder="Write your message here"
+              class="w-full bg-gray-700 text-gray-200 px-4 py-3 rounded-md border border-gray-600 focus:border-blue-500 focus:outline-none"></textarea>
+          </div>
+          <button
+            class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-md font-semibold transition-all duration-300">
+            Send Message
+          </button>
+        </form>
+      </div>
+      <div class="flex flex-col justify-center bg-gray-800 p-8 rounded-xl shadow-lg space-y-6">
+        <div>
+          <h3 class="text-2xl font-semibold text-blue-400 mb-2">Contact Information</h3>
+          <p class="text-gray-400">Feel free to reach out to us through any of the following channels.</p>
+        </div>
+        <div class="space-y-4">
+          <div class="flex items-center">
+            <i class="fa-solid fa-location-dot text-blue-500 text-xl mr-3"></i>
+            <p>Karachi, Pakistan</p>
+          </div>
+          <div class="flex items-center">
+            <i class="fa-solid fa-phone text-blue-500 text-xl mr-3"></i>
+            <p>+92 317 4736766</p>
+          </div>
+
+          <div class="flex items-center">
+            <i class="fa-solid fa-envelope text-blue-500 text-xl mr-3"></i>
+            <p>md.tabish102030@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="flex space-x-5 mt-6">
+          <a href="#" class="text-gray-400 hover:text-blue-500"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="text-gray-400 hover:text-blue-500"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="text-gray-400 hover:text-blue-500"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="text-gray-400 hover:text-blue-500"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-box">
+      <h2>Rent<span>Wheels</span></h2>
+      <p>Your trusted rent Wheels service providing comfort, reliability, and safety for your every trip.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Cars</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2025 <span>RentWheels</span>. All Rights Reserved | Designed by Muhammad Tabish
+  </div>
+</footer>
+</body>
+</html>

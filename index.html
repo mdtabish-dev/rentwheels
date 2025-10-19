@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RentWheels-home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body class="bg-[#0b0b0b] text-white">
+  <nav class="bg-[#111111] shadow-md fixed w-full top-0 left-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="#" class="text-2xl font-bold text-white">Rent<span class="text-blue-500"> Wheels</span></a>
+    <input type="checkbox" id="menu-toggle" class="hidden peer">
+    <label for="menu-toggle" class="cursor-pointer md:hidden text-white">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </label>
+    <ul
+      class="hidden md:flex space-x-8 font-medium text-gray-300 peer-checked:flex peer-checked:flex-col peer-checked:absolute peer-checked:top-16 peer-checked:left-0 peer-checked:w-full peer-checked:bg-[#111111] peer-checked:shadow-md peer-checked:space-x-0 peer-checked:space-y-4 peer-checked:px-6 peer-checked:py-4 transition-all duration-300">
+      <li><a href="index.html" class="hover:text-blue-500 border-b-2 border-transparent hover:border-blue-500 pb-1">Home</a></li>
+      <li><a href="#" class="hover:text-blue-500 border-b-2 border-transparent hover:border-blue-500 pb-1">Listing</a></li>
+      <li><a href="#" class="hover:text-blue-500 border-b-2 border-transparent hover:border-blue-500 pb-1">Testimonials</a></li>
+      <li><a href="#" class="hover:text-blue-500 border-b-2 border-transparent hover:border-blue-500 pb-1">Blog</a></li>
+      <li><a href="#" class="hover:text-blue-500 border-b-2 border-transparent hover:border-blue-500 pb-1">About</a></li>
+      <li><a href="contact.html" class="hover:text-blue-500 border-b-2 border-transparent hover:border-blue-500 pb-1">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+<section
+  class="relative bg-[url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80')] bg-cover bg-center min-h-screen flex items-center justify-center mt-20">
+  <div class="absolute inset-0 bg-black bg-opacity-70"></div>
+  <div class="relative z-10 w-full max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 items-center gap-10">
+    <div class="text-white space-y-6 text-center md:text-left">
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight">
+        Fast & Easy Way <br class="hidden sm:block"> To Rent A Car
+      </h1>
+      <p class="text-lg md:text-xl text-gray-300 max-w-md mx-auto md:mx-0">
+        Find your perfect car for any occasion! Quick, affordable, and reliable rental service.
+      </p>
+      <button class="bg-blue-500 text-black font-semibold px-6 py-3 rounded-md hover:bg-blue-400 transition">
+        Discover More
+      </button>
+    </div>
+    <div class="bg-[#111111] text-gray-200 rounded-2xl shadow-lg w-full max-w-md mx-auto p-8 border border-[#222]">
+      <h2 class="text-2xl font-semibold mb-6 text-blue-500 text-center">Find Your Car</h2>
+      <div class="space-y-4">
+        <div>
+          <label class="block text-sm font-medium mb-2 text-gray-400">Select Type</label>
+          <select
+            class="w-full bg-[#1a1a1a] border border-gray-600 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option>Select type</option>
+            <option>Toyota</option>
+            <option>Honda</option>
+            <option>Ford</option>
+            <option>Ferrari</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-2 text-gray-400">Pick-up Location</label>
+          <input type="text" placeholder="City, Airport..."
+            class="w-full bg-[#1a1a1a] border border-gray-600 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-2 text-gray-400">Drop-off Location</label>
+          <input type="text" placeholder="City, Airport..."
+            class="w-full bg-[#1a1a1a] border border-gray-600 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-2 text-gray-400">Pick-up Date</label>
+          <input type="date"
+            class="w-full bg-[#1a1a1a] border border-gray-600 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+        </div>
+        <button
+          class="w-full bg-blue-500 text-black font-semibold py-2 rounded-md hover:bg-blue-400 transition mt-4">
+          Search Now
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="how-section">
+  <h2>How it Works?</h2>
+  <p class="subtitle">Easy step to get you started</p>
+          <div class="steps">
+            <div class="step">
+              <div class="step-number">01.</div>
+              <h3>Select a car</h3>
+              <p>Browse and select from our wide variety of vehicles suited for any occasion.</p>
+            </div>
+
+            <div class="step">
+              <div class="step-number">02.</div>
+              <h3>Fill up form</h3>
+              <p>Provide basic details like location, dates, and preferences.</p>
+            </div>
+
+            <div class="step">
+              <div class="step-number">03.</div>
+              <h3>Payment</h3>
+              <p>Complete your booking with our secure and fast payment system.</p>
+            </div>
+          </div>
+
+</section>
+
+
+<section class="bg-gray-900 py-16">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <h2 class="text-3xl font-bold text-white mb-6">Ferrari Collection</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/ferrari1.jpg" alt="Ferrari" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Ferrari 488 GTB</h3>
+          <p class="text-gray-400 mb-4 flex-1">Powerful design and stunning performance.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 35,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/ferrari2.jpg" alt="Ferrari" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Ferrari Roma</h3>
+          <p class="text-gray-400 mb-4 flex-1">Luxury coupe with unmatched elegance.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 30,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/ferrari3.jpg" alt="Ferrari" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Ferrari Portofino</h3>
+          <p class="text-gray-400 mb-4 flex-1">Convertible style with Italian luxury.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 33,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/ferrari4.jpg" alt="Ferrari" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Ferrari F8 Spider</h3>
+          <p class="text-gray-400 mb-4 flex-1">Sleek, fast, and built for perfection.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 40,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <h2 class="text-3xl font-bold text-white mb-6">Honda Collection</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/honda1.jpg" alt="Honda" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Honda Civic</h3>
+          <p class="text-gray-400 mb-4 flex-1">Reliable and stylish daily drive.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 10,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/honda2.jpg" alt="Honda" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Honda Accord</h3>
+          <p class="text-gray-400 mb-4 flex-1">Spacious sedan for family comfort.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 12,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/honda3.jpg" alt="Honda" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Honda BR-V</h3>
+          <p class="text-gray-400 mb-4 flex-1">SUV power with a compact design.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 11,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/honda4.jpg" alt="Honda" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Honda City</h3>
+          <p class="text-gray-400 mb-4 flex-1">Comfort and efficiency combined.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 9,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  
+    <h2 class="text-3xl font-bold text-white mb-6">Toyota Collection</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/toyota1.webp" alt="Toyota" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Toyota Corolla</h3>
+          <p class="text-gray-400 mb-4 flex-1">Smooth drive with great fuel economy.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 8,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/toyota2.jpg" alt="Toyota" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Toyota Fortuner</h3>
+          <p class="text-gray-400 mb-4 flex-1">Off-road ready luxury SUV.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 15,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/toyota3.jpg" alt="Toyota" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Toyota Revo</h3>
+          <p class="text-gray-400 mb-4 flex-1">Strong performance and utility.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 13,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/toyota4.jpg" alt="Toyota" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Toyota Camry</h3>
+          <p class="text-gray-400 mb-4 flex-1">Luxury sedan with smooth handling.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 14,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <h2 class="text-3xl font-bold text-white mb-6">Ford Collection</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/ford1.jpg" alt="Ford" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Ford Mustang</h3>
+          <p class="text-gray-400 mb-4 flex-1">Iconic sports car with unmatched style.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 25,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/ford2.jpg" alt="Ford" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Ford EcoSport</h3>
+          <p class="text-gray-400 mb-4 flex-1">Compact SUV with modern comfort.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 12,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/ford3.jpg" alt="Ford" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Ford Ranger</h3>
+          <p class="text-gray-400 mb-4 flex-1">Strong pickup truck for tough jobs.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 16,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 hover:bg-gray-700 rounded-xl shadow-lg overflow-hidden flex flex-col transition">
+        <img src="./image/ford4.jpg" alt="Ford" class="h-48 w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <h3 class="text-xl font-semibold text-white mb-2">Ford Explorer</h3>
+          <p class="text-gray-400 mb-4 flex-1">Family SUV with premium comfort.</p>
+          <div class="mt-auto">
+            <p class="text-blue-400 font-bold mb-3">Rs. 18,000/day</p>
+            <button class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700">Rent Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="why-choose-us">
+  <div class="container">
+    <h2>Why Choose Us</h2>
+    <p class="intro">
+      We provide the best Rent Wheels services with affordable pricing, 24/7 support, and a wide range of vehicles.
+    </p>
+    <div class="features">
+      <div class="feature-box">
+        <i class="fa-solid fa-sack-dollar icon"></i>
+        <h3>Affordable Pricing</h3>
+        <p>Get luxury cars at pocket-friendly rates with no hidden charges.</p>
+      </div>
+      <div class="feature-box">
+        <i class="fa-solid fa-headset icon"></i>
+        <h3>24/7 Support</h3>
+        <p>Our team is available all day and night to assist you anytime.</p>
+      </div>
+      <div class="feature-box">
+        <i class="fa-solid fa-car-side icon"></i>
+        <h3>Wide Range of Cars</h3>
+        <p>Choose from economy, luxury, and sports cars according to your needs.</p>
+      </div>
+      <div class="feature-box">
+        <i class="fa-solid fa-calendar-check icon"></i>
+        <h3>Easy Booking</h3>
+        <p>Book your favorite car online in just a few clicks — fast & secure.</p>
+      </div>
+      <div class="feature-box">
+        <i class="fa-solid fa-gauge-high icon"></i>
+        <h3>Fast & Reliable</h3>
+        <p>Experience quick service with 100% reliability every time you rent.</p>
+      </div>
+      <div class="feature-box">
+        <i class="fa-solid fa-shield-halved icon"></i>
+        <h3>Safe & Secure</h3>
+        <p>Your safety is our top priority — fully insured cars and verified drivers.</p>
+      </div>
+    </div>
+  </div>
+        <section class="bg-slate-900 text-slate-100 py-20 text-center">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-4xl font-bold text-blue-400 mb-4">Top Deals</h2>
+    <p class="text-slate-400 mb-12">Get the best rent wheels offers at unbeatable prices.</p>
+
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+
+
+      <div class="bg-slate-800 rounded-xl overflow-hidden shadow-md hover:shadow-blue-500/30 hover:-translate-y-1 transition">
+        <img src="./image/ferrari-deal.jpg" alt="Ferrari SF90" class="w-full h-48 object-cover">
+        <div class="p-5">
+          <h3 class="text-lg font-semibold text-blue-400">Ferrari SF90</h3>
+          <p class="text-slate-400 mt-1 mb-3">$180 / day</p>
+          <button class="bg-blue-600 hover:bg-blue-700 text-white py-2 px-5 rounded-md transition">Rent Now</button>
+        </div>
+      </div>
+      <div class="bg-slate-800 rounded-xl overflow-hidden shadow-md hover:shadow-blue-500/30 hover:-translate-y-1 transition">
+        <img src="./image/ford-deal.jpg" alt="Ford Mustang" class="w-full h-48 object-cover">
+        <div class="p-5">
+          <h3 class="text-lg font-semibold text-blue-400">Ford Mustang</h3>
+          <p class="text-slate-400 mt-1 mb-3">$150 / day</p>
+          <button class="bg-blue-600 hover:bg-blue-700 text-white py-2 px-5 rounded-md transition">Rent Now</button>
+        </div>
+      </div>
+      <div class="bg-slate-800 rounded-xl overflow-hidden shadow-md hover:shadow-blue-500/30 hover:-translate-y-1 transition">
+        <img src="./image/honda-deal.jpg" alt="Honda Civic" class="w-full h-48 object-cover">
+        <div class="p-5">
+          <h3 class="text-lg font-semibold text-blue-400">Land cruiser</h3>
+          <p class="text-slate-400 mt-1 mb-3">$90 / day</p>
+          <button class="bg-blue-600 hover:bg-blue-700 text-white py-2 px-5 rounded-md transition">Rent Now</button>
+        </div>
+      </div>
+      <div class="bg-slate-800 rounded-xl overflow-hidden shadow-md hover:shadow-blue-500/30 hover:-translate-y-1 transition">
+        <img src="./image/toyota-deal.jpg" alt="Toyota Supra" class="w-full h-48 object-cover">
+        <div class="p-5">
+          <h3 class="text-lg font-semibold text-blue-400">Toyota Supra</h3>
+          <p class="text-slate-400 mt-1 mb-3">$130 / day</p>
+          <button class="bg-blue-600 hover:bg-blue-700 text-white py-2 px-5 rounded-md transition">Rent Now</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-box">
+      <h2>Rent<span>Wheels</span></h2>
+      <p>Your trusted car rental service providing comfort, reliability, and safety for your every trip.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Cars</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-box">
+      <h3>Contact Info</h3>
+      <ul>
+        <li><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</li>
+        <li><i class="fa-solid fa-phone"></i> +92 1234567890</li>
+        <li><i class="fa-solid fa-envelope"></i> abc@gmail.com</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2025 <span>RentWheels</span>. All Rights Reserved | Designed by Muhammad Tabish
+  </div>
+</footer>
+</body>
+</html>
